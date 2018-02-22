@@ -2,7 +2,7 @@
 
 ![](https://i.stack.imgur.com/ZVqYX.png)
 
-## Types of branches
+### Types of branches
 
 ## Main branches
 
