@@ -2,16 +2,16 @@
 
 ![](https://i.stack.imgur.com/ZVqYX.png)
 
-### Types of branches
+# Types of branches
 
 ## Main branches
 
-# 1. Master Branche
+### 1. Master Branche
 
 The master branche holds the application that is ready to be used by the users.
 This branche is always present because it is made with the repository.
 
-# 2. Development Branche
+### 2. Development Branche
 
 This branche has the source code for the application and does not have to be stable enough for release.
 If the application in this branche is stable enough for release it wil be merged into the master branche.
