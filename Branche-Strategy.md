@@ -30,7 +30,7 @@ The release branche is used to implement small bugfixes and adjustments before r
 this branche is merged of the development branche and wil be merged back into the developmentbranche if ready.
 this branche is usefull because it makes it possible to work further on the development branche while features can be added for later releases.
 
-### Hotfix branche
+### 3. Hotfix branche
 
 The hotfix branche is used to fix severe bugs in the master branche.
 this branche is merged from the master branche and can be merged back into the master branche but also into the development branche.
