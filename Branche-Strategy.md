@@ -18,4 +18,10 @@ If the application in this branche is stable enough for release it wil be merged
 
 ## Supporting branches
 
-# 
+### Feature branche
+
+The feature branche is merged of the development branche and wil be merged into the development branche if done.
+This branche is used to create new features for the development branche and is normally not part of the origin repo.
+If the feature is not relevant or a failure the branche kan be deleted without modifying the development branche.
+
+###
